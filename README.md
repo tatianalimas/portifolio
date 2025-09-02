@@ -1,2 +1,2 @@
 # portifolio
-👩🏿‍🎓📊Portfólio de projetos de dados e análise estatística
+👩🏿‍🎓 📊 Portfólio de projetos de dados e análise estatística
